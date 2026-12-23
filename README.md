@@ -22,6 +22,7 @@ A list to collect games that have a new challenge for you everyday.
 
 - [wordle](https://www.nytimes.com/games/wordle/index.html) - The now classic word guessing game.
 - [contexto](https://contexto.me/) - Guess the secret word based on how similar it is.
+- [WordJump](https://wordjump.fun/) - Change one letter at a time to climb from a start word to a target word in a free daily word ladder.
 
 
 ### Movies and Shows
